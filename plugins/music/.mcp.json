@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "music": {
+      "command": "uvx",
+      "args": ["free-music-library-mcp"],
+      "env": {
+        "MUSIC_MCP_JAMENDO_CLIENT_ID": "${MUSIC_MCP_JAMENDO_CLIENT_ID:-}"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "jones-plugins",
+  "owner": {
+    "name": "Jones"
+  },
+  "metadata": {
+    "description": "Plugins pessoais do Jones para o Claude Code (local e nuvem)."
+  },
+  "plugins": [
+    {
+      "name": "music",
+      "source": "./plugins/music",
+      "description": "Trilha sonora e música livre de direitos para vídeos, com licença filtrada e crédito pronto.",
+      "version": "1.0.0"
+    }
+  ]
+}

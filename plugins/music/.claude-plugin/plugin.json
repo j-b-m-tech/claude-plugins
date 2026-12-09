@@ -1,0 +1,8 @@
+{
+  "name": "music",
+  "version": "1.0.0",
+  "description": "Busca trilhas e músicas livres de direitos (Internet Archive, Wikimedia, Jamendo, Freesound, Incompetech) para vídeos, filtra por licença segura e entrega o texto de crédito.",
+  "author": {
+    "name": "Jones"
+  }
+}
