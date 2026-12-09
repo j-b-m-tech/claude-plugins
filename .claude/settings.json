@@ -1,0 +1,6 @@
+{
+  "extraKnownMarketplaces": {
+    "jones-plugins": { "source": { "source": "github", "repo": "j-b-m-tech/claude-plugins" } }
+  },
+  "enabledPlugins": { "music@jones-plugins": true }
+}
